@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-11-27T12:40:24Z",
+  "generated_at_utc": "2026-11-29T12:07:52Z",
   "mode": "openclash-mihomo",
   "successful_sources": 4,
   "enabled_sources": 4,
-  "raw_nodes": 1727,
-  "unique_nodes": 1047,
+  "raw_nodes": 1748,
+  "unique_nodes": 1067,
   "published_nodes": 300,
   "publication": "updated",
   "sources": [
@@ -16,20 +16,20 @@
     },
     {
       "source": "zhuhai",
-      "fetched": 26,
-      "valid": 24,
+      "fetched": 30,
+      "valid": 29,
       "error": null
     },
     {
       "source": "pawdroid",
-      "fetched": 9,
-      "valid": 9,
+      "fetched": 16,
+      "valid": 14,
       "error": null
     },
     {
       "source": "steam100",
-      "fetched": 4,
-      "valid": 4,
+      "fetched": 15,
+      "valid": 15,
       "error": null
     }
   ],
