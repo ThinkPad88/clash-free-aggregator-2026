@@ -1,44 +1,44 @@
 {
-  "generated_at_utc": "2026-12-17T10:00:24Z",
+  "generated_at_utc": "2026-12-19T09:22:31Z",
   "mode": "openclash-mihomo",
   "successful_sources": 4,
   "enabled_sources": 4,
-  "raw_nodes": 1926,
-  "unique_nodes": 1110,
+  "raw_nodes": 1992,
+  "unique_nodes": 1267,
   "published_nodes": 300,
   "publication": "updated",
   "sources": [
     {
       "source": "au1rxx",
-      "fetched": 1944,
-      "valid": 1880,
+      "fetched": 1988,
+      "valid": 1931,
       "error": null
     },
     {
       "source": "zhuhai",
-      "fetched": 32,
-      "valid": 30,
+      "fetched": 36,
+      "valid": 34,
       "error": null
     },
     {
       "source": "pawdroid",
-      "fetched": 15,
-      "valid": 15,
+      "fetched": 20,
+      "valid": 20,
       "error": null
     },
     {
       "source": "steam100",
-      "fetched": 1,
-      "valid": 1,
+      "fetched": 7,
+      "valid": 7,
       "error": null
     }
   ],
   "protocols": {
     "hysteria2": 2,
-    "ss": 57,
-    "trojan": 24,
-    "vless": 60,
-    "vmess": 157
+    "ss": 90,
+    "trojan": 15,
+    "vless": 105,
+    "vmess": 88
   },
   "regions": {
     "Other": 300
