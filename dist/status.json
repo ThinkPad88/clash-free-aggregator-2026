@@ -1,44 +1,43 @@
 {
-  "generated_at_utc": "2026-12-25T10:44:35Z",
+  "generated_at_utc": "2026-12-27T10:27:56Z",
   "mode": "openclash-mihomo",
-  "successful_sources": 3,
+  "successful_sources": 4,
   "enabled_sources": 4,
-  "raw_nodes": 1998,
-  "unique_nodes": 1473,
+  "raw_nodes": 2000,
+  "unique_nodes": 1514,
   "published_nodes": 300,
   "publication": "updated",
   "sources": [
     {
       "source": "au1rxx",
-      "fetched": 1994,
-      "valid": 1958,
+      "fetched": 1996,
+      "valid": 1947,
       "error": null
     },
     {
       "source": "zhuhai",
-      "fetched": 31,
-      "valid": 30,
+      "fetched": 32,
+      "valid": 32,
       "error": null
     },
     {
       "source": "pawdroid",
-      "fetched": 10,
-      "valid": 10,
+      "fetched": 20,
+      "valid": 20,
       "error": null
     },
     {
       "source": "steam100",
-      "fetched": 0,
-      "valid": 0,
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/steam-100/free-proxy-sub/data/clash.yaml"
+      "fetched": 1,
+      "valid": 1,
+      "error": null
     }
   ],
   "protocols": {
-    "hysteria2": 2,
-    "ss": 106,
-    "trojan": 1,
-    "vless": 76,
-    "vmess": 115
+    "hysteria2": 6,
+    "ss": 67,
+    "vless": 107,
+    "vmess": 120
   },
   "regions": {
     "Other": 300
